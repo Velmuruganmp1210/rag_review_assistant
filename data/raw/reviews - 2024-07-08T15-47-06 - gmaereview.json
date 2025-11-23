@@ -1,0 +1,3293 @@
+{
+  "reviews": [
+    {
+      "reviewId": "f43b861d-b759-4870-a264-546f5dbb7f7b",
+      "authorName": "Reginald Boyland",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tAwsome",
+            "lastModified": {
+              "seconds": "1720449390",
+              "nanos": 149000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "X8ULTRA",
+            "androidOsVersion": 31,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "X8ULTRA (X8ULTRA)",
+              "manufacturer": "DIALN",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 800,
+              "screenHeightPx": 1280,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 240,
+              "glEsVersion": 196610,
+              "ramMb": 2784
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "69fdc64b-6b1e-42ae-ba76-ea80b3fd2104",
+      "authorName": "Wendy McGowan",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tExcellent",
+            "lastModified": {
+              "seconds": "1720448650",
+              "nanos": 9000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "p3s",
+            "androidOsVersion": 31,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "p3s (Galaxy S21 Ultra 5G)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1440,
+              "screenHeightPx": 3200,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 10575
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "e1620e14-95d5-4cce-af5a-9c34cc216ade",
+      "authorName": "Jay Meiers",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tI enjoy playing it it has me hooked",
+            "lastModified": {
+              "seconds": "1720447257",
+              "nanos": 960000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "starlte",
+            "androidOsVersion": 29,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "starlte (Galaxy S9)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1440,
+              "screenHeightPx": 2960,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 480,
+              "glEsVersion": 196610,
+              "ramMb": 3610
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "dca3d4a4-3199-4208-864d-f0db73968a0c",
+      "authorName": "Rich kraft",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tOnce they updated it the fun was gone I deleted the app",
+            "lastModified": {
+              "seconds": "1720444865",
+              "nanos": 124000000
+            },
+            "starRating": 1,
+            "reviewerLanguage": "en",
+            "device": "r0q",
+            "androidOsVersion": 34,
+            "deviceMetadata": {
+              "productName": "r0q (Galaxy S22)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2340,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 480,
+              "glEsVersion": 196610,
+              "ramMb": 7228
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "15cb91fb-438c-4580-87fb-588302d9cca9",
+      "authorName": "Robbie Wilson",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tWay to many pop ups. Irritates the piss out of me.",
+            "lastModified": {
+              "seconds": "1720443813",
+              "nanos": 814000000
+            },
+            "starRating": 1,
+            "reviewerLanguage": "en",
+            "androidOsVersion": 31,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265"
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "9c60e379-ea9d-4ace-b4cb-6936f379d244",
+      "authorName": "Donna Gearing",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tNeed higher wins on watch ads coins never get over 500,000 never get the million or about",
+            "lastModified": {
+              "seconds": "1720443061",
+              "nanos": 84000000
+            },
+            "starRating": 4,
+            "reviewerLanguage": "en",
+            "device": "2027",
+            "androidOsVersion": 31,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "2027 (V2029_PK)",
+              "manufacturer": "Vivo",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 720,
+              "screenHeightPx": 1600,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 320,
+              "glEsVersion": 196610,
+              "ramMb": 3704
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "82a0db76-09d4-4670-8601-8cfcf2541294",
+      "authorName": "Susan Littell",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tGreat games",
+            "lastModified": {
+              "seconds": "1720441834",
+              "nanos": 29000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "androidOsVersion": 33,
+            "appVersionCode": 10118583,
+            "appVersionName": "3.45.220"
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "259a612d-3142-49db-a6bd-072cba904eb2",
+      "authorName": "Carol Stoll",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tIt seems like you can't win anything anymore. Not sure what's going on, but it's making me not wanting to play as much as what I use too. Might just stop playing it completely. I've been trying to win the Grand Jackpot to that Billions but am always 1 away. Just getting bored with it all. Going to give them a chance with this new thing with the diamonds . Let's see how it goes for all of us. Happy spinning, good luck everyone.",
+            "lastModified": {
+              "seconds": "1720440661",
+              "nanos": 113000000
+            },
+            "starRating": 3,
+            "reviewerLanguage": "en",
+            "device": "b0q",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "thumbsUpCount": 22,
+            "thumbsDownCount": 15,
+            "deviceMetadata": {
+              "productName": "b0q (Galaxy S22 Ultra)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1440,
+              "screenHeightPx": 3088,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 11204
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "2e86909b-4641-4098-b32a-d8d6f1c8df07",
+      "authorName": "Max Quinn",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tfun but payouts are way too low to keep playing.",
+            "lastModified": {
+              "seconds": "1720440156",
+              "nanos": 89000000
+            },
+            "starRating": 4,
+            "reviewerLanguage": "en",
+            "device": "OP516FL1",
+            "androidOsVersion": 28,
+            "appVersionCode": 10118583,
+            "appVersionName": "3.45.220",
+            "deviceMetadata": {
+              "productName": "OP516FL1 (OnePlus 10 Pro 5G)",
+              "manufacturer": "OnePlus",
+              "deviceClass": "FORM_FACTOR_TABLET",
+              "screenWidthPx": 900,
+              "screenHeightPx": 1600,
+              "nativePlatform": "ABI_X86_64,ABI_X86,ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 240,
+              "glEsVersion": 196610,
+              "ramMb": 4300
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "e3885f99-41be-41bc-af80-f9a401ea111c",
+      "authorName": "Gary Burney",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tGreat games,lots of fun and enjoyable as always",
+            "lastModified": {
+              "seconds": "1720439805",
+              "nanos": 590000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "gts7l",
+            "androidOsVersion": 33,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "thumbsUpCount": 1,
+            "deviceMetadata": {
+              "productName": "gts7l (Galaxy Tab S7)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_TABLET",
+              "screenWidthPx": 1600,
+              "screenHeightPx": 2560,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 340,
+              "glEsVersion": 196610,
+              "ramMb": 5648
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "68dd5784-a094-4b19-bb00-719d83d5acbe",
+      "authorName": "Esme Nel Wolmarans",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tLuv the old games you bring back. What about the walking death, please.",
+            "lastModified": {
+              "seconds": "1720437777",
+              "nanos": 964000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "HWSTK-HF",
+            "androidOsVersion": 29,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "HWSTK-HF (Y9 Prime 2019)",
+              "manufacturer": "Huawei",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2340,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 480,
+              "glEsVersion": 196610,
+              "ramMb": 3687
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "70deaded-6928-43be-847a-9d7cd434cc6a",
+      "authorName": "John Elers",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tAwesome and relaxing",
+            "lastModified": {
+              "seconds": "1720437721",
+              "nanos": 34000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "dm3q",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "dm3q (Galaxy S23 Ultra)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1440,
+              "screenHeightPx": 3088,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 11029
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "4d00e84c-0558-4088-a26e-ad0337ffe7bc",
+      "authorName": "Debbie Patterson",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tVery good very good good good",
+            "lastModified": {
+              "seconds": "1720436005",
+              "nanos": 683000000
+            },
+            "starRating": 4,
+            "reviewerLanguage": "en",
+            "device": "X8Max",
+            "androidOsVersion": 31,
+            "appVersionCode": 10118583,
+            "appVersionName": "3.45.220",
+            "deviceMetadata": {
+              "productName": "X8Max (X8Max)",
+              "manufacturer": "Xmobile",
+              "deviceClass": "FORM_FACTOR_TABLET",
+              "screenWidthPx": 800,
+              "screenHeightPx": 1280,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 213,
+              "glEsVersion": 196610,
+              "ramMb": 2739
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "1ebf1f72-5216-4786-9845-5ec1215c1907",
+      "authorName": "Latonia Nesmith",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tVery nice game for stress relief.",
+            "lastModified": {
+              "seconds": "1720435693",
+              "nanos": 717000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "gnevan",
+            "androidOsVersion": 33,
+            "deviceMetadata": {
+              "productName": "gnevan (moto g stylus (2023))",
+              "manufacturer": "Motorola",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 720,
+              "screenHeightPx": 1600,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 280,
+              "glEsVersion": 196610,
+              "ramMb": 3734
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "024969dd-4e16-473f-b8ac-91fe4b42e777",
+      "authorName": "Mina Paikea",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tFun",
+            "lastModified": {
+              "seconds": "1720429812",
+              "nanos": 202000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "a24",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118583,
+            "appVersionName": "3.45.220",
+            "deviceMetadata": {
+              "productName": "a24 (Galaxy A24)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2340,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 5659
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "074fe8bb-7502-4107-b8d9-97ddc7839811",
+      "authorName": "Robert",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tLove this gam",
+            "lastModified": {
+              "seconds": "1720426284",
+              "nanos": 39000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "a14xm",
+            "androidOsVersion": 33,
+            "deviceMetadata": {
+              "productName": "a14xm (Galaxy A14 5G)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2408,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 3608
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "54448fcc-0b64-412b-bb33-01db652127a9",
+      "authorName": "Preston Todd",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tPay to play...",
+            "lastModified": {
+              "seconds": "1720421729",
+              "nanos": 713000000
+            },
+            "starRating": 1,
+            "reviewerLanguage": "en",
+            "device": "dm3q",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "dm3q (Galaxy S23 Ultra)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1440,
+              "screenHeightPx": 3088,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 11029
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "62dcc39b-4968-40b7-8eb6-2f83d0fa62fd",
+      "authorName": "Pupps Plays",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tNice representation of real casino games. Although I believe you would have more hits at a real casino. Very poor win percentage. Your daily coins give you only enough for twenty spis at the lowest bet.",
+            "lastModified": {
+              "seconds": "1720420996",
+              "nanos": 125000000
+            },
+            "starRating": 2,
+            "reviewerLanguage": "en",
+            "device": "e1q",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118583,
+            "appVersionName": "3.45.220",
+            "deviceMetadata": {
+              "productName": "e1q (Galaxy S24)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2340,
+              "nativePlatform": "ABI_ARM64_V8",
+              "screenDensityDpi": 480,
+              "glEsVersion": 196610,
+              "ramMb": 7099
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "810881ce-9002-45a4-8d3f-735075089368",
+      "authorName": "Debra Loura",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tLots of excitement",
+            "lastModified": {
+              "seconds": "1720420546",
+              "nanos": 922000000
+            },
+            "starRating": 4,
+            "reviewerLanguage": "en",
+            "device": "DSH98123",
+            "androidOsVersion": 31,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "DSH98123 (Celero 5G 2.0)",
+              "manufacturer": "Dish",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 720,
+              "screenHeightPx": 1600,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 280,
+              "glEsVersion": 196610,
+              "ramMb": 3673
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "5ccd8f11-a1f1-4e0e-911b-78f971c1060a",
+      "authorName": "Timothy Moyers",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tFun to win",
+            "lastModified": {
+              "seconds": "1720416618",
+              "nanos": 722000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "pnangn",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "pnangn (moto g 5G - 2023)",
+              "manufacturer": "Motorola",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 720,
+              "screenHeightPx": 1600,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 280,
+              "glEsVersion": 196610,
+              "ramMb": 3472
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "c8ee3897-b403-44a1-99a9-b4d34b698710",
+      "authorName": "EsmÃ© Ferris",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tFun to play. Struggling to get continuous flow of credits.",
+            "lastModified": {
+              "seconds": "1720414819",
+              "nanos": 164000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "a53x",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "a53x (Galaxy A53 5G)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2400,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 5388
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "709c39c6-a23b-4c63-86e7-c34009ef5645",
+      "authorName": "Deanna",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tWow, I really love the graphics, mini games, and the ads!! I haven't seen one yet! Yay, I am enjoying this game so far, but I will update you more laterð",
+            "lastModified": {
+              "seconds": "1720404861",
+              "nanos": 627000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "r11q",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "r11q (Galaxy S23 FE)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2340,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 7229
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "f8034275-7393-4ddc-8e83-d4fb269a7607",
+      "authorName": "Sandra Kenny",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tGood game",
+            "lastModified": {
+              "seconds": "1720400049",
+              "nanos": 563000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "Luna_8_4G_TMO",
+            "androidOsVersion": 31,
+            "appVersionCode": 10118436,
+            "appVersionName": "3.44.517",
+            "deviceMetadata": {
+              "productName": "Luna_8_4G_TMO (TCL TAB 8 LE)",
+              "manufacturer": "TCL",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 800,
+              "screenHeightPx": 1280,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 240,
+              "glEsVersion": 196610,
+              "ramMb": 2808
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "4122390b-8dc8-4622-9e57-eb67743447c9",
+      "authorName": "Fred Tyson",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tI love this beautiful game",
+            "lastModified": {
+              "seconds": "1720398852",
+              "nanos": 350000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "cancunn",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "cancunn (moto g power 5G - 2024)",
+              "manufacturer": "Motorola",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2400,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 400,
+              "glEsVersion": 196610,
+              "ramMb": 7623
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "054a3c5b-573c-4817-bb7a-64ec5c31bd44",
+      "authorName": "Michael",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tWin win win fast n fun",
+            "lastModified": {
+              "seconds": "1720397323",
+              "nanos": 945000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "tonga",
+            "androidOsVersion": 31,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "tonga (moto g power (2022))",
+              "manufacturer": "Motorola",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 720,
+              "screenHeightPx": 1600,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 280,
+              "glEsVersion": 196610,
+              "ramMb": 3760
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "07973d0c-d92d-42ec-bbaf-3f4d0a58ccdb",
+      "authorName": "Leo Odwyer",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tlove games",
+            "lastModified": {
+              "seconds": "1720397216",
+              "nanos": 321000000
+            },
+            "starRating": 4,
+            "reviewerLanguage": "en",
+            "device": "e2s",
+            "androidOsVersion": 34,
+            "deviceMetadata": {
+              "productName": "e2s (Galaxy S24+)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1440,
+              "screenHeightPx": 3120,
+              "nativePlatform": "ABI_ARM64_V8",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 11208
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "97d4ba57-d60c-452b-a874-c8b85cb76b6a",
+      "authorName": "Sean Fogarty",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tð¤",
+            "lastModified": {
+              "seconds": "1720395964",
+              "nanos": 802000000
+            },
+            "starRating": 3,
+            "reviewerLanguage": "en",
+            "device": "a03su",
+            "androidOsVersion": 33,
+            "appVersionCode": 10118583,
+            "appVersionName": "3.45.220",
+            "deviceMetadata": {
+              "productName": "a03su (Galaxy A03s)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 720,
+              "screenHeightPx": 1600,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 280,
+              "glEsVersion": 196610,
+              "ramMb": 2783
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "df7b73e2-b37c-48f2-a9ba-f3cb1ef0846d",
+      "authorName": "vinessa battles",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tRun out of funds entirely too quickly, needs more bonus wins more often.",
+            "lastModified": {
+              "seconds": "1720394796",
+              "nanos": 94000000
+            },
+            "starRating": 1,
+            "reviewerLanguage": "en",
+            "device": "b0q",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "b0q (Galaxy S22 Ultra)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1440,
+              "screenHeightPx": 3088,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 11204
+            }
+          }
+        },
+        {
+          "developerComment": {
+            "text": "Hi Vinessa,\n\nPlease get in touch with us via our in app support button or our support link https://suport.produpctmadness.com/hc/en-us/requests/new and we will be more than happy to look into this further for you.",
+            "lastModified": {
+              "seconds": "1720403223",
+              "nanos": 356000000
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "03cd6dfa-2c02-4b79-83ff-2a9db21a5d98",
+      "authorName": "Regina Smith",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tKeep it up!! Great start, so far tyðð",
+            "lastModified": {
+              "seconds": "1720394059",
+              "nanos": 713000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "a14xm",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "thumbsUpCount": 1,
+            "thumbsDownCount": 1,
+            "deviceMetadata": {
+              "productName": "a14xm (Galaxy A14 5G)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2408,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 3608
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "821ccb8d-582c-48b4-adfb-90d1e86db94d",
+      "authorName": "Stephen Connor",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tI like it",
+            "lastModified": {
+              "seconds": "1720392918",
+              "nanos": 881000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "a15x",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "a15x (Galaxy A15 5G)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2340,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 3583
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "d2a18ac9-f303-415b-821c-71e29d4c2046",
+      "authorName": "Katherine Jones",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tLove Cashman. Best game ever!!!!$ð¤©ð¤©ððâ¤ï¸ðð¥³ðð",
+            "lastModified": {
+              "seconds": "1720392432",
+              "nanos": 62000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "a03su",
+            "androidOsVersion": 33,
+            "appVersionCode": 10118583,
+            "appVersionName": "3.45.220",
+            "thumbsDownCount": 1,
+            "deviceMetadata": {
+              "productName": "a03su (Galaxy A03s)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 720,
+              "screenHeightPx": 1600,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 280,
+              "glEsVersion": 196610,
+              "ramMb": 2783
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "cbdc573e-be50-4fdb-adfb-efbe88e8ba9a",
+      "authorName": "Jose Parsons",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tThe best game I ever played",
+            "lastModified": {
+              "seconds": "1720389980",
+              "nanos": 766000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "androidOsVersion": 33,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265"
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "ba8ada47-23ea-46a6-a5d5-14a625484cb6",
+      "authorName": "Lee Nyukli",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tä½ ä»¬éæ¸¸ææ²¡æä¸­å¤§å°ä¸ºä»ä¹2ä¸ªå®ç¸æ­»å¨é£é¢å¥½åç¥ç»çä¸æ ·OK",
+            "lastModified": {
+              "seconds": "1720388864"
+            },
+            "starRating": 1,
+            "reviewerLanguage": "zh-Hans",
+            "device": "OP5339L1",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "thumbsUpCount": 76,
+            "thumbsDownCount": 62,
+            "deviceMetadata": {
+              "productName": "OP5339L1 (OPPO Reno8 5G)",
+              "manufacturer": "Oppo",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2400,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 480,
+              "glEsVersion": 196610,
+              "ramMb": 7447
+            }
+          }
+        },
+        {
+          "developerComment": {
+            "text": "Hi Lee,\n\nPlease get in touch with us via our in app support button or our support link https://suport.produpctmadness.com/hc/en-us/requests/new and we will be more than happy to look into this further for you.",
+            "lastModified": {
+              "seconds": "1720403183",
+              "nanos": 773000000
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "d31958d0-5276-4ec2-946d-6599c942a7cb",
+      "authorName": "Resita Prater",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tâ£ï¸â£ï¸â£ï¸â£ï¸",
+            "lastModified": {
+              "seconds": "1720385888",
+              "nanos": 24000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "gtowifi",
+            "androidOsVersion": 30,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "gtowifi (Galaxy Tab A Kids Edition)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_TABLET",
+              "screenWidthPx": 800,
+              "screenHeightPx": 1280,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 213,
+              "glEsVersion": 196610,
+              "ramMb": 1847
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "0064837f-f3ae-4413-8962-d89301e85f5f",
+      "authorName": "Amy Requejo",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tGood",
+            "lastModified": {
+              "seconds": "1720385550",
+              "nanos": 184000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "androidOsVersion": 33,
+            "appVersionCode": 10118583,
+            "appVersionName": "3.45.220"
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "818ff086-bfa0-43c8-b732-c6d9f4b048d3",
+      "authorName": "Brenda Selm",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tWhen I lose all my coins this time I'm done with this game",
+            "lastModified": {
+              "seconds": "1720382863",
+              "nanos": 747000000
+            },
+            "starRating": 2,
+            "reviewerLanguage": "en",
+            "device": "r9q",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "thumbsUpCount": 5,
+            "deviceMetadata": {
+              "productName": "r9q (Galaxy S21 FE 5G)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2340,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 480,
+              "glEsVersion": 196610,
+              "ramMb": 5365
+            }
+          }
+        },
+        {
+          "developerComment": {
+            "text": "Hi,\nSorry to hear this, please get in touch with us via our in app support button or our support link https://support.productmadness.com/hc/en-us/requests/new and we will be more than happy to look into this further ð",
+            "lastModified": {
+              "seconds": "1717955005",
+              "nanos": 351000000
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "6b016456-7155-4c4f-9086-7d088017d09f",
+      "authorName": "Jeff",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tYears later, still aweful. Run by idiots.",
+            "lastModified": {
+              "seconds": "1720381108",
+              "nanos": 764000000
+            },
+            "starRating": 1,
+            "reviewerLanguage": "en",
+            "device": "a23xq",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "thumbsUpCount": 3,
+            "deviceMetadata": {
+              "productName": "a23xq (Galaxy A23 5G)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2408,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 3460
+            }
+          }
+        },
+        {
+          "developerComment": {
+            "text": "Hi Jeff,\n\nPlease get in touch with us via our in app support button or our support link https://suport.produpctmadness.com/hc/en-us/requests/new and we will be more than happy to look into this further for you.",
+            "lastModified": {
+              "seconds": "1720403125",
+              "nanos": 186000000
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "3034ecbd-43e2-4bcc-b228-1c5fab8f273d",
+      "authorName": "Beverly Skidmore",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tCan you please give me all of my credits back, yesterday I was playing, and I didn't hit max or didn't know I was hitting it. 32.000.000+ I love this game, and it relaxes me, please, Thank you.",
+            "lastModified": {
+              "seconds": "1720380621",
+              "nanos": 385000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "mid1035_mq",
+            "androidOsVersion": 30,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "mid1035_mq (100003562)",
+              "manufacturer": "onn.",
+              "deviceClass": "FORM_FACTOR_TABLET",
+              "screenWidthPx": 1200,
+              "screenHeightPx": 1920,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 320,
+              "glEsVersion": 196610,
+              "ramMb": 2905
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "3fd79da5-c846-47c6-8d03-ef2a763c9e65",
+      "authorName": "Jackie Allen",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tThis app has fun games. The playoffs are few and far between",
+            "lastModified": {
+              "seconds": "1720363283",
+              "nanos": 382000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "e3q",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "e3q (Galaxy S24 Ultra)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1440,
+              "screenHeightPx": 3120,
+              "nativePlatform": "ABI_ARM64_V8",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 11071
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "88d6036f-8b2d-4b2b-b68b-27bbfeb00038",
+      "authorName": "Khalid Mikha",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tExcellent game fun to play",
+            "lastModified": {
+              "seconds": "1720363229",
+              "nanos": 665000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "austin",
+            "androidOsVersion": 33,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "thumbsUpCount": 1,
+            "deviceMetadata": {
+              "productName": "austin (moto g 5G (2022))",
+              "manufacturer": "Motorola",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 720,
+              "screenHeightPx": 1600,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 280,
+              "glEsVersion": 196610,
+              "ramMb": 3660
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "d947bd41-6772-4d76-b10d-840f5f3dae0f",
+      "authorName": "Anna Heard",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tFun",
+            "lastModified": {
+              "seconds": "1720359819",
+              "nanos": 782000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "genevn",
+            "androidOsVersion": 33,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "genevn (moto g stylus 5G - 2023)",
+              "manufacturer": "Motorola",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2400,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 400,
+              "glEsVersion": 196610,
+              "ramMb": 3505
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "2af03a80-76c9-403d-83a4-6e8f50a4e7d7",
+      "authorName": "Anne Hamilton",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tJust love playing Cushman thank you for a great experience. â¤â¤ Still love Cashman.",
+            "lastModified": {
+              "seconds": "1720358453",
+              "nanos": 855000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "a51",
+            "androidOsVersion": 29,
+            "appVersionCode": 10118583,
+            "appVersionName": "3.45.220",
+            "thumbsUpCount": 6,
+            "thumbsDownCount": 3,
+            "deviceMetadata": {
+              "productName": "a51 (Galaxy A51)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2400,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 420,
+              "glEsVersion": 196610,
+              "ramMb": 5572
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "d0f5780c-f2bf-43c6-b212-dfc76f7b76b4",
+      "authorName": "Sara Sills",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tgreat game",
+            "lastModified": {
+              "seconds": "1720358441",
+              "nanos": 516000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "strongbad_cheets",
+            "androidOsVersion": 33,
+            "deviceMetadata": {
+              "productName": "strongbad_cheets (Qualcomm SC7180 Detachable)",
+              "manufacturer": "Google",
+              "deviceClass": "FORM_FACTOR_PC",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 1920,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 160,
+              "glEsVersion": 196610,
+              "ramMb": 7137
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "f2b09fa6-b364-4e84-b3b6-40daacb65e8e",
+      "authorName": "Roman Jones",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tLove the bonus",
+            "lastModified": {
+              "seconds": "1720357865",
+              "nanos": 637000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "r0q",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "r0q (Galaxy S22)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2340,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 480,
+              "glEsVersion": 196610,
+              "ramMb": 7228
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "ef1863d8-c129-4614-90f6-285958f82580",
+      "authorName": "DARREN DIZZY HADDEN",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tKool machines 5 stars plus from me âââââââââââââââ",
+            "lastModified": {
+              "seconds": "1720354458",
+              "nanos": 475000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "beyond0",
+            "androidOsVersion": 31,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "beyond0 (Galaxy S10e)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2280,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 480,
+              "glEsVersion": 196610,
+              "ramMb": 5412
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "96369e56-cefd-4c2b-ab6b-9eef037bfab6",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tGreat casino, lots of fun. Many choices for play",
+            "lastModified": {
+              "seconds": "1720352550",
+              "nanos": 630000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "e3q",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "thumbsDownCount": 2,
+            "deviceMetadata": {
+              "productName": "e3q (Galaxy S24 Ultra)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1440,
+              "screenHeightPx": 3120,
+              "nativePlatform": "ABI_ARM64_V8",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 11071
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "4089db66-7351-42a3-8a36-aee845c803ab",
+      "authorName": "Mark Foster",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tI just don't know why!",
+            "lastModified": {
+              "seconds": "1720350960",
+              "nanos": 115000000
+            },
+            "starRating": 1,
+            "reviewerLanguage": "en",
+            "device": "borneo",
+            "androidOsVersion": 30,
+            "deviceMetadata": {
+              "productName": "borneo (moto g power (2021))",
+              "manufacturer": "Motorola",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 720,
+              "screenHeightPx": 1600,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 280,
+              "glEsVersion": 196610,
+              "ramMb": 3725
+            }
+          }
+        },
+        {
+          "developerComment": {
+            "text": "Hi Mark,\n\nPlease get in touch with us via our in app support button or our support link https://suport.produpctmadness.com/hc/en-us/requests/new and we will be more than happy to look into this further for you.",
+            "lastModified": {
+              "seconds": "1720402465",
+              "nanos": 118000000
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "3836bce9-5da3-4c57-a21c-f1e12dda68e2",
+      "authorName": "Sally Gribble",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tAbsolutely the best app for slot machines, most enjoyable and easy to use ð",
+            "lastModified": {
+              "seconds": "1720350606",
+              "nanos": 939000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "r9q",
+            "androidOsVersion": 33,
+            "appVersionCode": 10118583,
+            "appVersionName": "3.45.220",
+            "deviceMetadata": {
+              "productName": "r9q (Galaxy S21 FE 5G)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2340,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 480,
+              "glEsVersion": 196610,
+              "ramMb": 5365
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "39560ec5-7d46-45ee-9456-60957e83c269",
+      "authorName": "Susan Dagneau",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tGreat games",
+            "lastModified": {
+              "seconds": "1720349843",
+              "nanos": 243000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "gta8wifi",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "gta8wifi (Galaxy Tab A8)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_TABLET",
+              "screenWidthPx": 1200,
+              "screenHeightPx": 1920,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 240,
+              "glEsVersion": 196610,
+              "ramMb": 2476
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "77f6758d-115a-4e44-9f17-8e7902513ac2",
+      "authorName": "Anthony Jules Taniwha",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tNot giving enough coins on the wheel spin & it should have a cash out transfer?'",
+            "lastModified": {
+              "seconds": "1720348492",
+              "nanos": 351000000
+            },
+            "starRating": 3,
+            "reviewerLanguage": "en",
+            "device": "OP52D1L1",
+            "androidOsVersion": 34,
+            "deviceMetadata": {
+              "productName": "OP52D1L1 (Find X5 Pro)",
+              "manufacturer": "Oppo",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1440,
+              "screenHeightPx": 3216,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 480,
+              "glEsVersion": 196610,
+              "ramMb": 11217
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "4f50296a-1338-4409-9004-1bd033f22af8",
+      "authorName": "Frank Bryen",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tGreat",
+            "lastModified": {
+              "seconds": "1720344798",
+              "nanos": 473000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "a12",
+            "androidOsVersion": 31,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "a12 (Galaxy A12)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 720,
+              "screenHeightPx": 1600,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 300,
+              "glEsVersion": 196610,
+              "ramMb": 3751
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "d127bf8b-66cf-4ee2-8835-57f34fd37738",
+      "authorName": "Julio Jermillo",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tExcelente ð",
+            "lastModified": {
+              "seconds": "1720336552",
+              "nanos": 768000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "es",
+            "device": "a14xm",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118583,
+            "appVersionName": "3.45.220",
+            "deviceMetadata": {
+              "productName": "a14xm (Galaxy A14 5G)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2408,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 3608
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "717d7b63-c2cf-4ffe-947c-35136d313c18",
+      "authorName": "Katrina Munday",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tfun",
+            "lastModified": {
+              "seconds": "1720336292",
+              "nanos": 434000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "TB330FU",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "TB330FU (èæ³å¹³æ¿çµè å¯å¤©K10c)",
+              "manufacturer": "Lenovo",
+              "deviceClass": "FORM_FACTOR_TABLET",
+              "screenWidthPx": 1200,
+              "screenHeightPx": 1920,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 240,
+              "glEsVersion": 196610,
+              "ramMb": 3843
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "e6925e91-052c-485f-b148-4830a7d97844",
+      "authorName": "Martin",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tAwesome ð",
+            "lastModified": {
+              "seconds": "1720334610",
+              "nanos": 550000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "a32x",
+            "androidOsVersion": 33,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "a32x (Galaxy A32 5G)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 720,
+              "screenHeightPx": 1600,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 300,
+              "glEsVersion": 196610,
+              "ramMb": 3530
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "e0e27e67-8abf-4613-a8e4-4651394d5218",
+      "authorName": "Jeff Deatherage",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tWins are going up....great art work.......cost will go up......fun but pricey.....",
+            "lastModified": {
+              "seconds": "1720334149",
+              "nanos": 721000000
+            },
+            "starRating": 4,
+            "reviewerLanguage": "en",
+            "device": "j3popelteatt",
+            "androidOsVersion": 24,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "j3popelteatt (Galaxy J3 Pop)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 720,
+              "screenHeightPx": 1280,
+              "nativePlatform": "ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 320,
+              "glEsVersion": 196609,
+              "ramMb": 1326
+            }
+          }
+        },
+        {
+          "developerComment": {
+            "text": "Hi Jeff,\n\nPlease get in touch with us via our in app support button or our support link https://suport.produpctmadness.com/hc/en-us/requests/new and we will be more than happy to look into this further for you.",
+            "lastModified": {
+              "seconds": "1720402350",
+              "nanos": 900000000
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "60f1b066-9069-47c0-8d5b-9ad51e6d8072",
+      "authorName": "Beth Jackson",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tFun to play, especially when I win some good coins. Only games I play",
+            "lastModified": {
+              "seconds": "1720331611",
+              "nanos": 679000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "star2qlteue",
+            "androidOsVersion": 29,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "thumbsDownCount": 2,
+            "deviceMetadata": {
+              "productName": "star2qlteue (Galaxy S9+)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1440,
+              "screenHeightPx": 2960,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 420,
+              "glEsVersion": 196610,
+              "ramMb": 5579
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "1e4ef84b-8c11-4d3e-a8cc-19b4b0e972c5",
+      "authorName": "Tammy Martin",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tMy favorite game!",
+            "lastModified": {
+              "seconds": "1720326995",
+              "nanos": 174000000
+            },
+            "starRating": 4,
+            "reviewerLanguage": "en",
+            "device": "tonga",
+            "androidOsVersion": 31,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "tonga (moto g power (2022))",
+              "manufacturer": "Motorola",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 720,
+              "screenHeightPx": 1600,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 280,
+              "glEsVersion": 196610,
+              "ramMb": 3760
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "ab57ad5b-4d5b-4642-a433-ff55c6a1fe43",
+      "authorName": "Denise Martin",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tVery addictive app! Love it. I especially love the games that are identical to those Aristocrat ones I used to play on real pokies at the club here in Australia.",
+            "lastModified": {
+              "seconds": "1720324498",
+              "nanos": 479000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "a15x",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "thumbsDownCount": 1,
+            "deviceMetadata": {
+              "productName": "a15x (Galaxy A15 5G)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2340,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 3583
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "3392435c-2736-4d55-b345-ec1778641ae0",
+      "authorName": "Daniel Wheat",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tThey paid me",
+            "lastModified": {
+              "seconds": "1720319385",
+              "nanos": 668000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "SV55216",
+            "androidOsVersion": 30,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "SV55216 (SV55216)",
+              "manufacturer": "Schok",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 480,
+              "screenHeightPx": 960,
+              "nativePlatform": "ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 240,
+              "glEsVersion": 196608,
+              "ramMb": 1877
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "7a2905d8-68ad-4534-9e7b-538f5662a768",
+      "authorName": "Jolea Telotta",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tðâ¤ï¸ðâ¤ï¸ðâ¤ï¸",
+            "lastModified": {
+              "seconds": "1720318732",
+              "nanos": 356000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "r8q",
+            "androidOsVersion": 33,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "r8q (Galaxy S20 FE 5G)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2400,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 480,
+              "glEsVersion": 196610,
+              "ramMb": 5628
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "a4a05304-ab2e-45d1-ae45-a52610a3b2e5",
+      "authorName": "Bennie Pye",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tFar as the game is great",
+            "lastModified": {
+              "seconds": "1720318385",
+              "nanos": 93000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "a35x",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "a35x (Galaxy A35 5G)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2340,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 7437
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "e6754b4d-3800-46d9-9f4a-3672e0441e82",
+      "authorName": "Gloria Gillis",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tenjoyable",
+            "lastModified": {
+              "seconds": "1720316557",
+              "nanos": 820000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "gts7xllite",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "gts7xllite (Galaxy Tab S7 FE 5G)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_TABLET",
+              "screenWidthPx": 1600,
+              "screenHeightPx": 2560,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 340,
+              "glEsVersion": 196610,
+              "ramMb": 5424
+            }
+          }
+        },
+        {
+          "developerComment": {
+            "text": "Thanks for the good review!",
+            "lastModified": {
+              "seconds": "1560650581",
+              "nanos": 620000000
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "581b1879-a01c-4349-a51e-9eb7792ef4ed",
+      "authorName": "Semone Peters",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tI like Cashman Slots Machines",
+            "lastModified": {
+              "seconds": "1720316467",
+              "nanos": 338000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "EA211005",
+            "androidOsVersion": 30,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "EA211005 (Pelican)",
+              "manufacturer": "AT&T",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 720,
+              "screenHeightPx": 1640,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 280,
+              "glEsVersion": 196610,
+              "ramMb": 3687
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "3a4a5991-a149-4bb1-b616-646a55931437",
+      "authorName": "Barbara Rhodes",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tBonuses are few and far in between!!!!!!!!! I don't like having a game interrupted to buy coins I can't afford!!!! I still feel the same.",
+            "lastModified": {
+              "seconds": "1720310997",
+              "nanos": 635000000
+            },
+            "starRating": 1,
+            "reviewerLanguage": "en",
+            "device": "gta7litewifi",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "thumbsUpCount": 5,
+            "thumbsDownCount": 1,
+            "deviceMetadata": {
+              "productName": "gta7litewifi (Galaxy Tab A7 Lite)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_TABLET",
+              "screenWidthPx": 800,
+              "screenHeightPx": 1340,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 213,
+              "glEsVersion": 196610,
+              "ramMb": 2857
+            }
+          }
+        },
+        {
+          "developerComment": {
+            "text": "Hi Barbara,\n\nPlease get in touch with us via our in app support button or our support link https://suport.produpctmadness.com/hc/en-us/requests/new and we will be more than happy to look into this further for you.",
+            "lastModified": {
+              "seconds": "1720402220",
+              "nanos": 848000000
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "4e70a557-4741-425d-857c-8298db3009a4",
+      "authorName": "Ayse G",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tI love this games and beautiful graphics, lot's of fun",
+            "lastModified": {
+              "seconds": "1720305679",
+              "nanos": 131000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "crownlte",
+            "androidOsVersion": 29,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "crownlte (Galaxy Note9)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1440,
+              "screenHeightPx": 2960,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 420,
+              "glEsVersion": 196610,
+              "ramMb": 5616
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "f4373d34-de04-4a95-81ea-77d9f523ae0c",
+      "authorName": "Carla Sanchez",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tA lsomegreat",
+            "lastModified": {
+              "seconds": "1720303768",
+              "nanos": 601000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "a14xm",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "a14xm (Galaxy A14 5G)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2408,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 3608
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "a53092ff-1c49-48b6-9adf-609931d7d1dc",
+      "authorName": "Lourdes Calvo",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tLove all the action on this game ð",
+            "lastModified": {
+              "seconds": "1720303041",
+              "nanos": 565000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "a20p",
+            "androidOsVersion": 29,
+            "deviceMetadata": {
+              "productName": "a20p (Galaxy A20)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 720,
+              "screenHeightPx": 1560,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 280,
+              "glEsVersion": 196610,
+              "ramMb": 2709
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "9b58f944-a6de-437b-ba91-a8484f2473f9",
+      "authorName": "Jhon Mynatt",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tJust started",
+            "lastModified": {
+              "seconds": "1720302701",
+              "nanos": 491000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "U616AT",
+            "androidOsVersion": 31,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "U616AT (WIKO VOIX)",
+              "manufacturer": "Wiko",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 720,
+              "screenHeightPx": 1600,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 280,
+              "glEsVersion": 196610,
+              "ramMb": 2786
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "b61e563b-ec2f-421a-94b5-e312033ad8f1",
+      "authorName": "Tiffani Howland",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tGood game...very real, feels like a live casino!",
+            "lastModified": {
+              "seconds": "1720302634",
+              "nanos": 758000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "crownqltesq",
+            "androidOsVersion": 28,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "crownqltesq (Galaxy Note9)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1440,
+              "screenHeightPx": 2960,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 420,
+              "glEsVersion": 196610,
+              "ramMb": 5576
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "531e2c2a-7431-49b1-85ca-ad6acc6e8a1d",
+      "authorName": "Joanie Brewer",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tLove the games but can't hardly wln.",
+            "lastModified": {
+              "seconds": "1720302505",
+              "nanos": 373000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "a53x",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "a53x (Galaxy A53 5G)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2400,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 5388
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "99353b4a-96a1-4704-8796-fd374a0c84d4",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tSo much fun, lot's of free coins love this game",
+            "lastModified": {
+              "seconds": "1720300878",
+              "nanos": 850000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "DGF",
+            "androidOsVersion": 31,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "DGF (Nokia C110)",
+              "manufacturer": "Nokia",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 720,
+              "screenHeightPx": 1560,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 280,
+              "glEsVersion": 196610,
+              "ramMb": 2817
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "dfcb8d81-bc8c-4c4f-8ddb-2b55fac756a3",
+      "authorName": "Debra Hoofman",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tLove it!!!! Still a big high 5!!! I'm loving the bigger bonuses and rewards!! Someone finally heard me! Yeah!!! Yes! Five stars again!! Loving it! Still a big high 5!! Love it! Still love this game and high 10!! GO Cashman! I'm still loving this game!! G0 Cashman!!!!!!!!!ð¥°ð¥°",
+            "lastModified": {
+              "seconds": "1720298109",
+              "nanos": 808000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "gta7litewifi",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "thumbsUpCount": 8,
+            "thumbsDownCount": 2,
+            "deviceMetadata": {
+              "productName": "gta7litewifi (Galaxy Tab A7 Lite)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_TABLET",
+              "screenWidthPx": 800,
+              "screenHeightPx": 1340,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 213,
+              "glEsVersion": 196610,
+              "ramMb": 2857
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "e446c255-c44d-489e-b978-08a7cc50d325",
+      "authorName": "sj0001",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tDownloaded for points from another game. Definitely have to pay to play. Gives very little free coins to play daily. Stuck either buying or waiting for timers to run out to collect a tiny useless amount.",
+            "lastModified": {
+              "seconds": "1720296570",
+              "nanos": 775000000
+            },
+            "starRating": 1,
+            "reviewerLanguage": "en",
+            "device": "crownqltesq",
+            "androidOsVersion": 29,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "crownqltesq (Galaxy Note9)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1440,
+              "screenHeightPx": 2960,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 420,
+              "glEsVersion": 196610,
+              "ramMb": 5576
+            }
+          }
+        },
+        {
+          "developerComment": {
+            "text": "Hi,\n\nPlease get in touch with us via our in app support button or our support link https://suport.produpctmadness.com/hc/en-us/requests/new and we will be more than happy to look into this further for you.",
+            "lastModified": {
+              "seconds": "1720402164",
+              "nanos": 358000000
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "8f93e896-3360-4242-ac26-bb083a4ac64e",
+      "authorName": "Gru Tejeda",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tJust playing",
+            "lastModified": {
+              "seconds": "1720296020",
+              "nanos": 418000000
+            },
+            "starRating": 3,
+            "reviewerLanguage": "en",
+            "device": "t2q",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "t2q (Galaxy S21+ 5G)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2400,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 7362
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "c0a3dee2-8b9c-4d42-9684-a52ffd0a8fc2",
+      "authorName": "Rena Osteen",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tFun fun fun .",
+            "lastModified": {
+              "seconds": "1720295110",
+              "nanos": 822000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "androidOsVersion": 33,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265"
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "8b1d2995-9a60-4c93-b9bb-2786745ec660",
+      "authorName": "Esteban Nasillo",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tCero estrellas. Esta app NO es buena. Por favor dejen jugar dando mas crÃ©ditos gratis. No te dejan completar los puzzles. Me falta uno hace meses. Te derivan con soporte y siempre pero siempre te responden igual sin darte soluciÃ³n. La misma respuesta para cualquier problema. Desaparecieron los videos de publicidad para obtener crÃ©ditos gratis. Productos Madness son MUY MALOS. NO Jueguen acÃ¡.",
+            "lastModified": {
+              "seconds": "1720283725",
+              "nanos": 313000000
+            },
+            "starRating": 1,
+            "reviewerLanguage": "es",
+            "device": "a04",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "thumbsUpCount": 184,
+            "thumbsDownCount": 71,
+            "deviceMetadata": {
+              "productName": "a04 (Galaxy A04)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 720,
+              "screenHeightPx": 1600,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 300,
+              "glEsVersion": 196610,
+              "ramMb": 3792
+            }
+          }
+        },
+        {
+          "developerComment": {
+            "text": "Hi Esteban,\n\nPlease get in touch with us via our in app support button or our support link https://suport.produpctmadness.com/hc/en-us/requests/new and we will be more than happy to look into this further for you.",
+            "lastModified": {
+              "seconds": "1720290213",
+              "nanos": 428000000
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "dff3a485-1c7e-4ee5-82db-416682060055",
+      "authorName": "Marsha Goodwin",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tNot as good as it use to be before all the changes",
+            "lastModified": {
+              "seconds": "1720281501",
+              "nanos": 254000000
+            },
+            "starRating": 1,
+            "reviewerLanguage": "en",
+            "device": "judyp",
+            "androidOsVersion": 29,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "thumbsUpCount": 11,
+            "thumbsDownCount": 1,
+            "deviceMetadata": {
+              "productName": "judyp (LG V35 ThinQ)",
+              "manufacturer": "LGE",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1440,
+              "screenHeightPx": 2880,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 560,
+              "glEsVersion": 196610,
+              "ramMb": 5647
+            }
+          }
+        },
+        {
+          "developerComment": {
+            "text": "Hi Marsha,\n\nPlease get in touch with us via our in app support button or our support link https://suport.produpctmadness.com/hc/en-us/requests/new and we will be more than happy to look into this further for you.",
+            "lastModified": {
+              "seconds": "1720290168",
+              "nanos": 664000000
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "6d709506-64fa-415b-baea-adc3b1478ef4",
+      "authorName": "Lizel MÃ¼ller",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tOne have to looseð",
+            "lastModified": {
+              "seconds": "1720280325",
+              "nanos": 349000000
+            },
+            "starRating": 1,
+            "reviewerLanguage": "en",
+            "device": "a3core",
+            "androidOsVersion": 33,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "thumbsUpCount": 3,
+            "deviceMetadata": {
+              "productName": "a3core (Galaxy A03 Core)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 720,
+              "screenHeightPx": 1600,
+              "nativePlatform": "ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 320,
+              "glEsVersion": 196610,
+              "ramMb": 1846
+            }
+          }
+        },
+        {
+          "developerComment": {
+            "text": "Hi Lizel,\n\nPlease get in touch with us via our in app support button or our support link https://suport.produpctmadness.com/hc/en-us/requests/new and we will be more than happy to look into this further for you.",
+            "lastModified": {
+              "seconds": "1719620392",
+              "nanos": 546000000
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "17d0330a-9cc2-4d6a-936e-0509b2081e01",
+      "authorName": "Tommy Blanton",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tGood game",
+            "lastModified": {
+              "seconds": "1720279475",
+              "nanos": 595000000
+            },
+            "starRating": 4,
+            "reviewerLanguage": "en",
+            "device": "z3q",
+            "androidOsVersion": 33,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "z3q (Galaxy S20 Ultra 5G)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1440,
+              "screenHeightPx": 3200,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 420,
+              "glEsVersion": 196610,
+              "ramMb": 10602
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "6f99960e-b346-4311-a120-bbd5632e2c83",
+      "authorName": "Pat Hammon",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tHave played for over a year very few only 3 major jackpots and I play tons each day!",
+            "lastModified": {
+              "seconds": "1720278893",
+              "nanos": 118000000
+            },
+            "starRating": 4,
+            "reviewerLanguage": "en",
+            "device": "a54x",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "a54x (Galaxy A54 5G)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2340,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 7437
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "7a031890-89df-48aa-8f11-032db20c1c68",
+      "authorName": "BENOUAR MOHAMED",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tVerry Good slots",
+            "lastModified": {
+              "seconds": "1720277183",
+              "nanos": 131000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "fr",
+            "device": "j8y18lte",
+            "androidOsVersion": 29,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "thumbsUpCount": 1,
+            "deviceMetadata": {
+              "productName": "j8y18lte (Galaxy On8)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 720,
+              "screenHeightPx": 1480,
+              "nativePlatform": "ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 280,
+              "glEsVersion": 196610,
+              "ramMb": 3541
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "5bac0e9d-884e-4714-bd28-99a9ac6ffefe",
+      "authorName": "Kelly Cashman",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tBest games ever",
+            "lastModified": {
+              "seconds": "1720276932",
+              "nanos": 541000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "gts4lv",
+            "androidOsVersion": 30,
+            "appVersionCode": 10118583,
+            "appVersionName": "3.45.220",
+            "deviceMetadata": {
+              "productName": "gts4lv (Galaxy Tab S5e)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_TABLET",
+              "screenWidthPx": 1600,
+              "screenHeightPx": 2560,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 360,
+              "glEsVersion": 196610,
+              "ramMb": 3643
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "86381645-f88a-498f-9acd-1a60dd2218dd",
+      "authorName": "Ahmed Achour",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tTrÃ¨s furieux contre vous ,voilÃ  Ã  plusieurs reprises j'avais plus de 600000000 de crÃ©dit qui disparaissent en 3 coups ,la faute est la touche (bet max )trop proche de la touche spin qui met tout le crÃ©dit en mise sans mÃªme se rendre compte, il faut trouver une solution Ã  cela je suis sur que vous le savez trÃ¨s bien je dirais mÃªme que c'est fait exprÃ¨s pour piÃ©ger les clients et c'est dÃ©gueulasse",
+            "lastModified": {
+              "seconds": "1720274808",
+              "nanos": 432000000
+            },
+            "starRating": 1,
+            "reviewerLanguage": "fr",
+            "device": "a32",
+            "androidOsVersion": 33,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "a32 (Galaxy A32)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2400,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 420,
+              "glEsVersion": 196610,
+              "ramMb": 3645
+            }
+          }
+        },
+        {
+          "developerComment": {
+            "text": "Hi Ahmed,\n\nPlease get in touch with us via our in app support button or our support link https://suport.produpctmadness.com/hc/en-us/requests/new and we will be more than happy to look into this further for you.",
+            "lastModified": {
+              "seconds": "1720290140",
+              "nanos": 546000000
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "28928215-7c38-4e8f-844b-9391884efdfe",
+      "authorName": "Stacey Lawrence",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tI love this game",
+            "lastModified": {
+              "seconds": "1720273622",
+              "nanos": 814000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "a15x",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "a15x (Galaxy A15 5G)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2340,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 3583
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "61ecb0e8-1757-4a8e-a64a-7a3388c66429",
+      "authorName": "Terri Lawson",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tGame has casino favorites, great graphics. Takes a while to build credits without buying, but so far games are fun.",
+            "lastModified": {
+              "seconds": "1720272840",
+              "nanos": 222000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "gta8wifi",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "gta8wifi (Galaxy Tab A8)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_TABLET",
+              "screenWidthPx": 1200,
+              "screenHeightPx": 1920,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 240,
+              "glEsVersion": 196610,
+              "ramMb": 2476
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "74f5a137-ca9b-424e-a1ea-6288980bd91d",
+      "authorName": "Dee Ross",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tHave fun",
+            "lastModified": {
+              "seconds": "1720271219",
+              "nanos": 260000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "a13x",
+            "androidOsVersion": 33,
+            "appVersionCode": 10117533,
+            "appVersionName": "3.42.235",
+            "deviceMetadata": {
+              "productName": "a13x (Galaxy A13 5G)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 720,
+              "screenHeightPx": 1600,
+              "nativePlatform": "ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 300,
+              "glEsVersion": 196610,
+              "ramMb": 3616
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "cf74368d-205f-428d-a8b7-f935afafed52",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tGreat games",
+            "lastModified": {
+              "seconds": "1720263477",
+              "nanos": 315000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "a5y17lte",
+            "androidOsVersion": 26,
+            "appVersionCode": 10111527,
+            "appVersionName": "3.19.104",
+            "deviceMetadata": {
+              "productName": "a5y17lte (Galaxy A5(2017))",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 1920,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 480,
+              "glEsVersion": 196610,
+              "ramMb": 2815
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "90af2ecf-dae7-403a-87c3-35be1adeffcd",
+      "authorName": "Mirjana Linarello",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tIt's fun and there are my favourites games in it.",
+            "lastModified": {
+              "seconds": "1720262718",
+              "nanos": 969000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "gt510wifi",
+            "androidOsVersion": 25,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "gt510wifi (Galaxy Tab A)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_TABLET",
+              "screenWidthPx": 768,
+              "screenHeightPx": 1024,
+              "nativePlatform": "ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 160,
+              "glEsVersion": 196608,
+              "ramMb": 1428
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "d287efce-cf29-44af-a559-36471328bdc0",
+      "authorName": "spot",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tLove it",
+            "lastModified": {
+              "seconds": "1720257744",
+              "nanos": 763000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "gta3xl",
+            "androidOsVersion": 30,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "gta3xl (Galaxy Tab A)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_TABLET",
+              "screenWidthPx": 1200,
+              "screenHeightPx": 1920,
+              "nativePlatform": "ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 240,
+              "glEsVersion": 196610,
+              "ramMb": 1776
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "121a35fb-6c03-4ab2-96d6-9147c2c1be82",
+      "authorName": "ROBIN ENGLE",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tð Great Games!ð GREAT wins! So much FUN!BIG WINS!! LOVE THE CASHMAN! BONUSES ð I love this Casino!!! WIN'S!!ð",
+            "lastModified": {
+              "seconds": "1720255980",
+              "nanos": 463000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "b4q",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118436,
+            "appVersionName": "3.44.517",
+            "deviceMetadata": {
+              "productName": "b4q (Galaxy Z Flip4)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2640,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 480,
+              "glEsVersion": 196610,
+              "ramMb": 7268
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "01b00c7f-2962-4cb6-905c-3198af30052c",
+      "authorName": "MD.munnaf Ali",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tGood ð",
+            "lastModified": {
+              "seconds": "1720251265",
+              "nanos": 39000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "itel-A661L",
+            "androidOsVersion": 30,
+            "deviceMetadata": {
+              "productName": "itel-A661L (A49)",
+              "manufacturer": "Itel",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 720,
+              "screenHeightPx": 1612,
+              "nativePlatform": "ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 320,
+              "glEsVersion": 196610,
+              "ramMb": 1899
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "d66629f7-f145-4357-8909-c1b7f4c048a9",
+      "authorName": "Cj Pollard",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tCashman is the bomb",
+            "lastModified": {
+              "seconds": "1720249776",
+              "nanos": 11000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "dm3q",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "dm3q (Galaxy S23 Ultra)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1440,
+              "screenHeightPx": 3088,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 11029
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "2daad535-abe0-4fe2-b51a-8cacfb602454",
+      "authorName": "Karen Nelson",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tAwesome",
+            "lastModified": {
+              "seconds": "1720245733",
+              "nanos": 668000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "Seoul",
+            "androidOsVersion": 29,
+            "appVersionCode": 10118583,
+            "appVersionName": "3.45.220",
+            "deviceMetadata": {
+              "productName": "Seoul (Alcatel 1B)",
+              "manufacturer": "TCT (Alcatel)",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 720,
+              "screenHeightPx": 1440,
+              "nativePlatform": "ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 320,
+              "glEsVersion": 196608,
+              "ramMb": 1883
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "e7fd0b3a-9597-4e5d-a458-95ed66383c96",
+      "authorName": "Alma D",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tWaist of time. I have to uninstall it.",
+            "lastModified": {
+              "seconds": "1720245263",
+              "nanos": 531000000
+            },
+            "starRating": 1,
+            "reviewerLanguage": "en",
+            "device": "p3q",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "p3q (Galaxy S21 Ultra 5G)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1440,
+              "screenHeightPx": 3200,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 10312
+            }
+          }
+        },
+        {
+          "developerComment": {
+            "text": "Hi Alma,\n\nPlease get in touch with us via our in app support button or our support link https://suport.produpctmadness.com/hc/en-us/requests/new and we will be more than happy to look into this further for you.",
+            "lastModified": {
+              "seconds": "1720289970",
+              "nanos": 591000000
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "b7e8913b-4668-4a79-b782-7d7e3eaf965d",
+      "authorName": "Mark Richards",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tCan not even play because pop up ads",
+            "lastModified": {
+              "seconds": "1720243782",
+              "nanos": 49000000
+            },
+            "starRating": 4,
+            "reviewerLanguage": "en",
+            "device": "B160V",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "B160V (B160V)",
+              "manufacturer": "Blu",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 720,
+              "screenHeightPx": 1612,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 280,
+              "glEsVersion": 196610,
+              "ramMb": 2816
+            }
+          }
+        },
+        {
+          "developerComment": {
+            "text": "Hi Mark,\n\nPlease get in touch with us via our in app support button or our support link https://suport.produpctmadness.com/hc/en-us/requests/new and we will be more than happy to look into this further for you.",
+            "lastModified": {
+              "seconds": "1719598040",
+              "nanos": 676000000
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "f67faabc-d2f0-49f6-a940-38909b8fd9fe",
+      "authorName": "rachel tielves",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tAt least this app entertains you",
+            "lastModified": {
+              "seconds": "1720243527",
+              "nanos": 173000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "gts7fewifi",
+            "androidOsVersion": 33,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "gts7fewifi (Galaxy Tab S7 FE)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_TABLET",
+              "screenWidthPx": 1600,
+              "screenHeightPx": 2560,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 340,
+              "glEsVersion": 196610,
+              "ramMb": 3394
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "a7c804f8-91a4-485c-8fc4-df4054fcefe2",
+      "authorName": "braddo 1972",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tSmallest payouts if any the game is a SCAM to drag real money from you if you don't buy it will bankrupt you quickly sad that there are thrives out there stealing from people",
+            "lastModified": {
+              "seconds": "1720242807",
+              "nanos": 665000000
+            },
+            "starRating": 1,
+            "reviewerLanguage": "en",
+            "device": "gts4lwifi",
+            "androidOsVersion": 29,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "gts4lwifi (Galaxy Tab S4)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_TABLET",
+              "screenWidthPx": 1600,
+              "screenHeightPx": 2560,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 360,
+              "glEsVersion": 196610,
+              "ramMb": 3589
+            }
+          }
+        },
+        {
+          "developerComment": {
+            "text": "Hi,\n\nPlease get in touch with us via our in app support button or our support link https://suport.produpctmadness.com/hc/en-us/requests/new and we will be more than happy to look into this further for you.",
+            "lastModified": {
+              "seconds": "1720289939",
+              "nanos": 926000000
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "deaf62fc-2d77-4aa7-af47-486f8327f295",
+      "authorName": "Angela",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tFun",
+            "lastModified": {
+              "seconds": "1720242315",
+              "nanos": 482000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "a14xm",
+            "androidOsVersion": 34,
+            "deviceMetadata": {
+              "productName": "a14xm (Galaxy A14 5G)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2408,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 3608
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "555d8543-2fb5-4536-8407-416f443aec17",
+      "authorName": "Lalbegim Dushanbieva",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tI like ð ð",
+            "lastModified": {
+              "seconds": "1720242174",
+              "nanos": 659000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "b2q",
+            "androidOsVersion": 34,
+            "appVersionCode": 10107028,
+            "appVersionName": "2.59.438",
+            "deviceMetadata": {
+              "productName": "b2q (Galaxy Z Flip3 5G)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2640,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 480,
+              "glEsVersion": 196610,
+              "ramMb": 7388
+            }
+          }
+        }
+      ]
+    },
+    {
+      "reviewId": "2d8e6a1b-47ae-4b72-93c5-3f00e7bf7cc2",
+      "authorName": "Steven",
+      "comments": [
+        {
+          "userComment": {
+            "text": "\tDifferent from the others, I will be playing a lot more of this game now that I have got a chance to win.",
+            "lastModified": {
+              "seconds": "1720241655",
+              "nanos": 285000000
+            },
+            "starRating": 5,
+            "reviewerLanguage": "en",
+            "device": "a23xq",
+            "androidOsVersion": 34,
+            "appVersionCode": 10118895,
+            "appVersionName": "3.46.265",
+            "deviceMetadata": {
+              "productName": "a23xq (Galaxy A23 5G)",
+              "manufacturer": "Samsung",
+              "deviceClass": "FORM_FACTOR_PHONE",
+              "screenWidthPx": 1080,
+              "screenHeightPx": 2408,
+              "nativePlatform": "ABI_ARM64_V8,ABI_ARM_V7,ABI_ARM",
+              "screenDensityDpi": 450,
+              "glEsVersion": 196610,
+              "ramMb": 3460
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "tokenPagination": {
+    "nextPageToken": "AGkSnOxYMgUr2i6mSGbCn4gI8bNSYQz_kGMA2glP6fAQtkTDaCXXxtZlynsLPOuIuvnVnpxStT289b-CTLdplH69UybSy0-NGcml0QZp2xtefAV5oPJpegfmufdkBYTsd_OJsmBsdND9X2agilaqvGl_y-2hcLFOP5AmhFGmcKh2jTq3aAfGNdcKk_sh7MMoujE80ncztZedP6cvHqfOs0oWqTnyRcMxDOMkY0qX-XkziNzDI-JCHhg"
+  }
+}

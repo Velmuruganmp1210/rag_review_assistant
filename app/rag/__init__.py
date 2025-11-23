@@ -1,0 +1,1 @@
+"""Retrieval‑augmented generation logic and vector store ingestion."""

@@ -1,0 +1,1 @@
+"""Application package containing ingestion, database, RAG logic and UI modules."""
